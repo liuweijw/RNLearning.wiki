@@ -1,1 +1,3 @@
-Welcome to the RN-Learing wiki!
+Welcome to the RNLearning wiki!
+
+从这里开始吧！
