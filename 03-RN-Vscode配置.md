@@ -18,7 +18,7 @@ React Native Tools
     // tab 自动缩进2个空格
     "editor.tabSize": 2,
     // 每次保存的时候自动格式化
-    "editor.formatOnSave": true,
+    "editor.formatOnSave": false,
     // 打开同类多个文件
     "workbench.editor.enablePreview": false,
     // Turns auto fix on save on or off.
