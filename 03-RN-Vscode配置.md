@@ -67,6 +67,7 @@ React Native Tools
     "javascript.format.enable": false,
     "atomKeymap.promptV3Features": true,
     "editor.multiCursorModifier": "ctrlCmd",
-    "editor.formatOnPaste": true
+    "editor.formatOnPaste": false,
+    "java.errors.incompleteClasspath.severity": "ignore"
 }
 ~~~
