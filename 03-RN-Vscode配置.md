@@ -7,6 +7,7 @@
 Prettier
 React Native Snippet
 React Native Tools
+Bracket Pair Colorizer
 ~~~ 
 
 3、Vscode 配置（选用）
